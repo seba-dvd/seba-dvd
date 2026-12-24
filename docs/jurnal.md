@@ -25,6 +25,6 @@
 - Tabelul licenței: stare pe fiecare modul (Sub-GHz și Wi-Fi pe Pi; BLE parțial; NFC și IR doar pe PC)
 - Acțiunile din workflow fixate pe SHA
 - Verificat cu capturi pe desktop (1280 px) și mobil (400 px)
-**Decizii:** ContactBook scos din profil până la curățarea fișierelor cu contacte.
-**Următorul pas:** curățarea repo-urilor ContactBook și PortScanner.
+**Decizii:** ContactBook scos temporar, apoi repus: contactele sunt fictive (David).
+**Următorul pas:** curățarea rapoartelor de scanare din PortScanner.
 **Conversație:** https://claude.ai/code/session_012CqDNRAwzCE1JmWxqGtizm

@@ -160,6 +160,7 @@
 <p align="center">
   <a href="https://github.com/seba-dvd/seba-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seba-dvd&repo=seba-portfolio&theme=tokyonight&hide_border=true" alt="seba-portfolio" /></a>
   <a href="https://github.com/seba-dvd/PortScanner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seba-dvd&repo=PortScanner&theme=tokyonight&hide_border=true" alt="PortScanner" /></a>
+  <a href="https://github.com/seba-dvd/ContactBook"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seba-dvd&repo=ContactBook&theme=tokyonight&hide_border=true" alt="ContactBook" /></a>
 </p>
 
 ## 📊 GitHub stats

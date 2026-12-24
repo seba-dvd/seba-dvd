@@ -10,7 +10,7 @@ README-ul afișat pe https://github.com/seba-dvd, în engleză, pentru recrutori
 - 2026-12-24 — Straja e prima în grila „Top projects”; NutriTrack (privat) trimite la portofoliu, nu la un 404 (Claude, neobiectat)
 - 2026-12-24 — Contact prin portofoliu, CV și LinkedIn; adresa de e-mail nu e scrisă în README (Claude, neobiectat)
 - 2026-12-24 — VaultCore apare cu topologia în README, fără link: repo-ul e privat (David a cerut să fie arătat; forma: Claude)
-- 2026-12-24 — ContactBook scos din „More repositories” până la curățarea fișierelor cu contacte (Claude)
+- 2026-12-24 — ContactBook rămâne în „More repositories”: contactele din repo sunt fictive (confirmat de David)
 
 ## Mediu de lucru
 - Nu există build sau teste: un singur fișier, `README.md`, randat de GitHub.
