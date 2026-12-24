@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Sebastian%20👋&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Telecom%20student%20·%20Security%20%26%20software%20·%20Brașov,%20Romania&descAlignY=58&descSize=18" alt="Header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Sebastian%20👋&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Telecom%20student%20·%20Security%20and%20software%20·%20Brașov,%20Romania&descAlignY=58&descSize=18" alt="Header banner" />
 </p>
 
 <p align="center">
@@ -35,41 +35,36 @@
 ## ⭐ Flagship project
 
 <!-- Thesis: the repository is private until the defence (2027). Once it is public, change the "code" badge. -->
+<a href="https://seba-pilat.vercel.app/en/projects/rpi-pentest"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:f59e0b,100:b45309&height=120&text=Multi-Tool%20Pentesting%20Platform&fontSize=38&fontColor=ffffff&fontAlignY=42&desc=Bachelor's%20thesis%20·%20Radio%20and%20IoT%20security%20on%20Raspberry%20Pi&descSize=17&descAlignY=72" width="100%" alt="Multi-Tool Pentesting Platform, bachelor's thesis" /></a>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/status-in%20progress-f59e0b?style=for-the-badge" alt="Status: in progress" />
+  <a href="https://seba-pilat.vercel.app/en/projects/rpi-pentest"><img src="https://img.shields.io/badge/project%20page-0e75b6?style=for-the-badge" alt="Project page" /></a>
+  <a href="https://github.com/seba-dvd/rpi-multitool-pentest"><img src="https://img.shields.io/badge/code-private%20until%20the%20defence-555555?style=for-the-badge&logo=github&logoColor=white" alt="Code: private until the defence" /></a>
+</p>
+<p>A portable, modular <b>Raspberry Pi 4</b> device that captures and analyses short-range radio and IoT protocols, then writes the audit report automatically. It builds on proven open-source tools such as libnfc; my contribution is the integration, the audit method and the reporting.</p>
 <table align="center">
-  <tr>
-    <td width="820">
-      <a href="https://seba-pilat.vercel.app/en/projects/rpi-pentest"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:f59e0b,100:b45309&height=120&text=Multi-Tool%20Pentesting%20Platform&fontSize=38&fontColor=ffffff&fontAlignY=42&desc=Bachelor's%20thesis%20·%20Radio%20%26%20IoT%20security%20on%20Raspberry%20Pi&descSize=17&descAlignY=72" width="100%" alt="Multi-Tool Pentesting Platform, bachelor's thesis" /></a>
-      <p align="center">
-        <img src="https://img.shields.io/badge/status-in%20progress-f59e0b?style=for-the-badge" alt="Status: in progress" />
-        <a href="https://seba-pilat.vercel.app/en/projects/rpi-pentest"><img src="https://img.shields.io/badge/project%20page-0e75b6?style=for-the-badge" alt="Project page" /></a>
-        <a href="https://github.com/seba-dvd/rpi-multitool-pentest"><img src="https://img.shields.io/badge/code-private%20until%20the%20defence-555555?style=for-the-badge&logo=github&logoColor=white" alt="Code: private until the defence" /></a>
-      </p>
-      <p>A portable, modular <b>Raspberry Pi 4</b> device that captures and analyses short-range radio and IoT protocols, then writes the audit report automatically. It builds on proven open-source tools such as libnfc; my contribution is the integration, the audit method and the reporting.</p>
-      <table align="center">
-        <tr><th>Module</th><th>What it audits</th><th>Status</th></tr>
-        <tr><td><b>Sub-GHz</b> · CC1101</td><td>433 MHz remotes: fixed or rolling code</td><td>✅ First hardware test passed (4 of 4 transmissions)</td></tr>
-        <tr><td><b>NFC / RFID</b> · PN532</td><td>13.56 MHz cards, read-only</td><td rowspan="4">🧪 Code written and tested on a PC; hardware tests next</td></tr>
-        <tr><td><b>Infrared</b></td><td>NEC, Samsung, Sony and RC5 remotes</td></tr>
-        <tr><td><b>Wi-Fi</b></td><td>Encryption, WPS and PMF, from a passive scan</td></tr>
-        <tr><td><b>Bluetooth LE</b></td><td>Scan and read-only GATT inspection</td></tr>
-      </table>
-      <ul>
-        <li><b>One interface for every module</b> (detect → capture → analyse → report) on top of a hardware abstraction layer, so 290+ automated tests run without the device</li>
-        <li><b>Three ways to use it:</b> command line, local web dashboard (FastAPI) and a TFT screen interface, which runs in a simulator for now</li>
-        <li><b>Privacy built in:</b> card and device identifiers appear in reports only as pseudonyms</li>
-        <li><b>Authorised testing only:</b> my own equipment or written permission, receive-only by default</li>
-      </ul>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Raspberry%20Pi%204-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi 4" />
-        <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/SPI%20·%20I²C%20·%20GPIO-334155?style=flat-square" alt="SPI · I²C · GPIO" />
-        <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
-      </p>
-    </td>
-  </tr>
+  <tr><th>Module</th><th>What it audits</th><th>Status</th></tr>
+  <tr><td><b>Sub-GHz</b> · CC1101</td><td>433 MHz remotes: fixed or rolling code</td><td>✅ First hardware test passed</td></tr>
+  <tr><td><b>NFC / RFID</b> · PN532</td><td>13.56 MHz cards, read-only</td><td rowspan="4">🧪 Tested on a PC, hardware next</td></tr>
+  <tr><td><b>Infrared</b></td><td>NEC, Samsung, Sony and RC5 remotes</td></tr>
+  <tr><td><b>Wi-Fi</b></td><td>Encryption, WPS and PMF, from a passive scan</td></tr>
+  <tr><td><b>Bluetooth LE</b></td><td>Scan and read-only GATT inspection</td></tr>
 </table>
+<ul>
+  <li><b>One interface for every module</b> (detect → capture → analyse → report) on top of a hardware abstraction layer, so 290+ automated tests run without the device</li>
+  <li><b>Three ways to use it:</b> command line, local web dashboard (FastAPI) and a TFT screen interface, which runs in a simulator for now</li>
+  <li><b>Privacy built in:</b> card and device identifiers appear in reports only as pseudonyms</li>
+  <li><b>Authorised testing only:</b> my own equipment or written permission, receive-only by default</li>
+</ul>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Raspberry%20Pi%204-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi 4" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/SPI%20·%20I²C%20·%20GPIO-334155?style=flat-square" alt="SPI · I²C · GPIO" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" />
+</p>
 
 ## 🚀 Top projects
 
