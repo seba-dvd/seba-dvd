@@ -32,3 +32,5 @@
 ## 2026-12-24 — Licența: doar capabilități
 **Făcut:** coloana cu stadiul testelor scoasă din tabelul licenței; tabelul spune doar ce poate face fiecare modul.
 **Decizii:** fără stadiu de implementare sau testare la licență (David).
+- Unite: ContactBook #1 (datele sunt fictive), PortScanner #1 (doar rapoarte de exemplu permise), seba-portfolio #21 (pagina licenței).
+**Următorul pas:** verificarea primei rulări a workflow-ului zilnic cu acțiunile fixate pe SHA.
