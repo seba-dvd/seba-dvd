@@ -44,12 +44,12 @@
 </p>
 <p>A portable, modular <b>Raspberry Pi 4</b> device that captures and analyses short-range radio and IoT protocols, then writes the audit report automatically. It builds on proven open-source tools such as libnfc; my contribution is the integration, the audit method and the reporting.</p>
 <table align="center">
-  <tr><th>Module</th><th>What it audits</th><th>Status</th></tr>
-  <tr><td><b>Sub-GHz</b> · CC1101</td><td>433 MHz remotes: fixed or rolling code</td><td>✅ First hardware test passed</td></tr>
-  <tr><td><b>NFC / RFID</b> · PN532</td><td>13.56 MHz cards, read-only</td><td rowspan="4">🧪 Tested on a PC, hardware next</td></tr>
-  <tr><td><b>Infrared</b></td><td>NEC, Samsung, Sony and RC5 remotes</td></tr>
-  <tr><td><b>Wi-Fi</b></td><td>Encryption, WPS and PMF, from a passive scan</td></tr>
-  <tr><td><b>Bluetooth LE</b></td><td>Scan and read-only GATT inspection</td></tr>
+  <tr><th>Module</th><th>What it audits</th><th>Tested so far</th></tr>
+  <tr><td><b>Sub-GHz</b> · CC1101</td><td>433 MHz remotes: fixed or rolling code</td><td>✅ On the Pi: 4 of 4 fixed-code test signals</td></tr>
+  <tr><td><b>Wi-Fi</b></td><td>Encryption, WPS and PMF, from a passive scan</td><td>✅ On the Pi: first passive scans</td></tr>
+  <tr><td><b>Bluetooth LE</b></td><td>Scan and read-only GATT inspection</td><td>🔧 On the Pi: scan works, inspection in progress</td></tr>
+  <tr><td><b>NFC / RFID</b> · PN532</td><td>13.56 MHz cards, read-only</td><td>🧪 On a PC, hardware next</td></tr>
+  <tr><td><b>Infrared</b></td><td>NEC, Samsung, Sony and RC5 remotes</td><td>🧪 On a PC, hardware next</td></tr>
 </table>
 <ul>
   <li><b>One interface for every module</b> (detect → capture → analyse → report) on top of a hardware abstraction layer, so 290+ automated tests run without the device</li>
@@ -72,7 +72,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/seba-dvd/Straja"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366f1,100:1e1b4b&height=110&text=🛡️%20Straja&fontSize=60&fontColor=ffffff" width="100%" alt="Straja" /></a>
-      <p>Self-hosted mini-SOC: scheduled TCP, HTTP and TLS checks, incidents that open and close on their own, and an audit log. Spring Boot microservices behind a gateway with Keycloak sign-in and rate limiting. Attack detection is in progress.</p>
+      <p>Self-hosted mini-SOC: scheduled TCP, HTTP and TLS checks, incidents that open and close on their own, and an audit log. Spring Boot microservices behind a gateway with Keycloak sign-in and rate limiting. Attack detection is on its way in an open pull request.</p>
       <img src="https://img.shields.io/badge/Java%2021-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
       <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
       <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak" />
@@ -82,13 +82,34 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/seba-dvd/live-auction-app"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,100:7c2d12&height=110&text=🔨%20Live%20Auction%20App&fontSize=60&fontColor=ffffff" width="100%" alt="Live Auction App" /></a>
-      <p>Live auction platform with virtual coins: real-time bidding over WebSockets, fund reservation, anti-sniping and automatic closing. Spring Boot microservices behind a JWT API gateway.</p>
+      <p>Auction platform with virtual coins, built as Spring Boot microservices.</p>
+      <p><b>Working:</b> accounts, JWT login and gateway, wallet, fund reservations and settlements.<br/><b>Next:</b> live bidding over WebSockets, anti-sniping, automatic closing.</p>
       <p><b>My role:</b> project manager · user-service &amp; api-gateway</p>
       <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/team-5%20members-8957e5?style=flat-square" alt="Team of 5" />
+      <img src="https://img.shields.io/badge/in%20progress-f59e0b?style=flat-square" alt="in progress" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:0c4a6e&height=70&text=🏦%20VaultCore%20Bank%20Network&fontSize=34&fontColor=ffffff" width="100%" alt="VaultCore Bank Network" />
+      <p>Network of a fictional bank, designed and built in Cisco Packet Tracer: headquarters in Brașov, a branch in Cluj, 19 VLANs and 22 configured devices.</p>
+      <a href="assets/vaultcore-topology.jpg"><img src="assets/vaultcore-topology.jpg" width="100%" alt="VaultCore Bank topology in Packet Tracer: simulated Internet, card processor, perimeter firewall, DMZ, routing core, server room, access floors and the Cluj branch" /></a>
+      <ul>
+        <li><b>Perimeter:</b> ASA firewall with a DMZ, PAT, and an AES-256 IPsec tunnel to the card processor</li>
+        <li><b>Core:</b> two-area OSPF with MD5 authentication, inter-VLAN routing with HSRP, Rapid-PVST+</li>
+        <li><b>Tested:</b> STP and OSPF take the backup path when a link goes down, traffic crosses the IPsec tunnel, and port security shuts the port when an unknown device connects</li>
+      </ul>
+      <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
+      <img src="https://img.shields.io/badge/OSPF-334155?style=flat-square" alt="OSPF" />
+      <img src="https://img.shields.io/badge/IPsec-334155?style=flat-square" alt="IPsec" />
+      <img src="https://img.shields.io/badge/Cisco%20ASA-334155?style=flat-square" alt="Cisco ASA" />
+      <img src="https://img.shields.io/badge/VLAN-334155?style=flat-square" alt="VLAN" />
+      <img src="https://img.shields.io/badge/course%20project-8957e5?style=flat-square" alt="course project" />
+      <img src="https://img.shields.io/badge/code:%20private-555555?style=flat-square" alt="Private code" />
     </td>
   </tr>
   <tr>
@@ -139,7 +160,6 @@
 <p align="center">
   <a href="https://github.com/seba-dvd/seba-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seba-dvd&repo=seba-portfolio&theme=tokyonight&hide_border=true" alt="seba-portfolio" /></a>
   <a href="https://github.com/seba-dvd/PortScanner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seba-dvd&repo=PortScanner&theme=tokyonight&hide_border=true" alt="PortScanner" /></a>
-  <a href="https://github.com/seba-dvd/ContactBook"><img src="https://github-readme-stats.vercel.app/api/pin/?username=seba-dvd&repo=ContactBook&theme=tokyonight&hide_border=true" alt="ContactBook" /></a>
 </p>
 
 ## 📊 GitHub stats
