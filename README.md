@@ -44,16 +44,16 @@
 </p>
 <p>A portable, modular <b>Raspberry Pi 4</b> device that captures and analyses short-range radio and IoT protocols, then writes the audit report automatically. It builds on proven open-source tools such as libnfc; my contribution is the integration, the audit method and the reporting.</p>
 <table align="center">
-  <tr><th>Module</th><th>What it audits</th><th>Tested so far</th></tr>
-  <tr><td><b>Sub-GHz</b> · CC1101</td><td>433 MHz remotes: fixed or rolling code</td><td>✅ On the Pi: 4 of 4 fixed-code test signals</td></tr>
-  <tr><td><b>Wi-Fi</b></td><td>Encryption, WPS and PMF, from a passive scan</td><td>✅ On the Pi: first passive scans</td></tr>
-  <tr><td><b>Bluetooth LE</b></td><td>Scan and read-only GATT inspection</td><td>🔧 On the Pi: scan works, inspection in progress</td></tr>
-  <tr><td><b>NFC / RFID</b> · PN532</td><td>13.56 MHz cards, read-only</td><td>🧪 On a PC, hardware next</td></tr>
-  <tr><td><b>Infrared</b></td><td>NEC, Samsung, Sony and RC5 remotes</td><td>🧪 On a PC, hardware next</td></tr>
+  <tr><th>Module</th><th>What it can do</th></tr>
+  <tr><td><b>Sub-GHz</b> · CC1101</td><td>Receives 433 MHz remotes and tells fixed codes from rolling codes</td></tr>
+  <tr><td><b>NFC / RFID</b> · PN532</td><td>Reads 13.56 MHz cards, identifies the type and flags known weaknesses</td></tr>
+  <tr><td><b>Infrared</b></td><td>Captures, decodes and replays NEC, Samsung, Sony and RC5 remotes</td></tr>
+  <tr><td><b>Wi-Fi</b></td><td>Checks encryption, WPS and PMF from a passive scan</td></tr>
+  <tr><td><b>Bluetooth LE</b></td><td>Scans for devices and inspects their GATT services, read-only</td></tr>
 </table>
 <ul>
-  <li><b>One interface for every module</b> (detect → capture → analyse → report) on top of a hardware abstraction layer, so 290+ automated tests run without the device</li>
-  <li><b>Three ways to use it:</b> command line, local web dashboard (FastAPI) and a TFT screen interface, which runs in a simulator for now</li>
+  <li><b>One interface for every module</b> (detect → capture → analyse → report), on top of a hardware abstraction layer</li>
+  <li><b>Three ways to use it:</b> command line, local web dashboard (FastAPI) and a TFT screen with three buttons</li>
   <li><b>Privacy built in:</b> card and device identifiers appear in reports only as pseudonyms</li>
   <li><b>Authorised testing only:</b> my own equipment or written permission, receive-only by default</li>
 </ul>

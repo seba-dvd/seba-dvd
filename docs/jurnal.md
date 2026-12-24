@@ -28,3 +28,7 @@
 **Decizii:** ContactBook scos temporar, apoi repus: contactele sunt fictive (David).
 **Următorul pas:** curățarea rapoartelor de scanare din PortScanner.
 **Conversație:** https://claude.ai/code/session_012CqDNRAwzCE1JmWxqGtizm
+
+## 2026-12-24 — Licența: doar capabilități
+**Făcut:** coloana cu stadiul testelor scoasă din tabelul licenței; tabelul spune doar ce poate face fiecare modul.
+**Decizii:** fără stadiu de implementare sau testare la licență (David).

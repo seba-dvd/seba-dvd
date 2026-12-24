@@ -11,6 +11,7 @@ README-ul afișat pe https://github.com/seba-dvd, în engleză, pentru recrutori
 - 2026-12-24 — Contact prin portofoliu, CV și LinkedIn; adresa de e-mail nu e scrisă în README (Claude, neobiectat)
 - 2026-12-24 — VaultCore apare cu topologia în README, fără link: repo-ul e privat (David a cerut să fie arătat; forma: Claude)
 - 2026-12-24 — ContactBook rămâne în „More repositories”: contactele din repo sunt fictive (confirmat de David)
+- 2026-12-24 — La licență se scrie doar ce poate face dispozitivul, nu ce e implementat sau testat (David)
 
 ## Mediu de lucru
 - Nu există build sau teste: un singur fișier, `README.md`, randat de GitHub.
@@ -25,7 +26,7 @@ README-ul afișat pe https://github.com/seba-dvd, în engleză, pentru recrutori
 - `docs/jurnal.md` — jurnalul sesiunilor
 
 ## Cifre de referință
-- 291 de teste ale licenței, fără hardware, trecute (măsurat 2026-12-24, `pytest -m "not hw"`, Python 3.13). În README: „290+”.
+- 291 de teste ale licenței, fără hardware, trecute (măsurat 2026-12-24, `pytest -m "not hw"`, Python 3.13).
 - NutriTrack: 262 de alimente, 58 de exerciții (din README-ul lui).
 
 ## Capcane cunoscute
@@ -35,9 +36,8 @@ README-ul afișat pe https://github.com/seba-dvd, în engleză, pentru recrutori
 - Bot-ul face commit zilnic pe `main`: `git fetch` înainte de orice merge.
 
 ## Unde am rămas
-README-ul e la zi: stările corespund cu ce s-a testat, iar pagina e verificată pe desktop și mobil (tema luminoasă).
+README-ul e la zi: pagina e verificată pe desktop și mobil (tema luminoasă).
 La fiecare schimbare importantă într-un proiect, se actualizează:
-- tabelul „Tested so far” al licenței, după noi teste pe hardware;
 - „Working / Next” la Live Auction App, când intră licitarea live în `main`;
 - Straja, după merge-ul PR-ului cu detectarea atacurilor;
 - badge-ul „private until the defence”, după susținere (comentariu în README).
