@@ -9,6 +9,8 @@ README-ul afișat pe https://github.com/seba-dvd, în engleză, pentru recrutori
 - 2026-12-24 — Repo-ul licenței rămâne privat până la susținere (2027), conform documentației lui; badge-ul spune asta, iar pagina publică e cea din portofoliu (Claude, neobiectat)
 - 2026-12-24 — Straja e prima în grila „Top projects”; NutriTrack (privat) trimite la portofoliu, nu la un 404 (Claude, neobiectat)
 - 2026-12-24 — Contact prin portofoliu, CV și LinkedIn; adresa de e-mail nu e scrisă în README (Claude, neobiectat)
+- 2026-12-24 — VaultCore apare cu topologia în README, fără link: repo-ul e privat (David a cerut să fie arătat; forma: Claude)
+- 2026-12-24 — ContactBook scos din „More repositories” până la curățarea fișierelor cu contacte (Claude)
 
 ## Mediu de lucru
 - Nu există build sau teste: un singur fișier, `README.md`, randat de GitHub.
@@ -17,12 +19,13 @@ README-ul afișat pe https://github.com/seba-dvd, în engleză, pentru recrutori
 
 ## Structura repo-ului
 - `README.md` — profilul
+- `assets/vaultcore-topology.jpg` — captura topologiei VaultCore (nume și adrese fictive)
 - `profile-3d-contrib/` — grafice generate zilnic; nu se editează de mână
 - `.github/workflows/profile-3d.yml` — le regenerează la 03:00 UTC și face commit pe `main`
 - `docs/jurnal.md` — jurnalul sesiunilor
 
 ## Cifre de referință
-- 291 de teste ale licenței, fără hardware, trecute (măsurat 2026-12-24, commit 4d10ab2, `pytest -m "not hw"`, Python 3.13). În README: „290+”.
+- 291 de teste ale licenței, fără hardware, trecute (măsurat 2026-12-24, `pytest -m "not hw"`, Python 3.13). În README: „290+”.
 - NutriTrack: 262 de alimente, 58 de exerciții (din README-ul lui).
 
 ## Capcane cunoscute
@@ -32,11 +35,10 @@ README-ul afișat pe https://github.com/seba-dvd, în engleză, pentru recrutori
 - Bot-ul face commit zilnic pe `main`: `git fetch` înainte de orice merge.
 
 ## Unde am rămas
-README-ul nou e pe `main` din 2026-12-24 (8f7e94b).
-De corectat, în ordine:
-1. Live Auction App: textul prezintă ca gata licitarea live, anti-sniping și închiderea automată; pe `main` (f926537) sunt neimplementate. Badge „in progress” și separare între ce merge și ce e planificat.
-2. Tabelul licenței: starea Wi-Fi și BLE de aliniat cu testele pe hardware (de confirmat cu jurnalul licenței); la Sub-GHz testul a acoperit doar cod fix.
-3. Acțiunile din workflow fixate pe SHA, nu pe tag.
-4. Verificare pe mobil și în tema întunecată.
-
-După susținere: badge-ul „private until the defence” se schimbă (comentariu în README).
+README-ul e la zi: stările corespund cu ce s-a testat, iar pagina e verificată pe desktop și mobil (tema luminoasă).
+La fiecare schimbare importantă într-un proiect, se actualizează:
+- tabelul „Tested so far” al licenței, după noi teste pe hardware;
+- „Working / Next” la Live Auction App, când intră licitarea live în `main`;
+- Straja, după merge-ul PR-ului cu detectarea atacurilor;
+- badge-ul „private until the defence”, după susținere (comentariu în README).
+Neverificat: tema întunecată.

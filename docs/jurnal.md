@@ -10,9 +10,21 @@
 **A picat / abandonat:**
 - Două bannere stricate — `%26` în capsule-render; înlocuit cu „and”
 - Blocul licenței ca tabel în tabel — depășea lățimea paginii; refăcut cu un tabel simplu
-- VaultCore nu a fost inclus — repo privat; s-a citit doar `main`, iar munca mai nouă e într-un PR deschis
+- VaultCore nu a fost inclus în prima versiune — repo privat
 **Găsit după merge (necorectat):**
 - Descrierea Live Auction App prezintă ca gata funcții neimplementate pe `main`
 - Starea Wi-Fi / BLE din tabelul licenței pare în urmă față de testele din 2026-12-23 (de confirmat)
 **Următorul pas:** corectarea descrierii Live Auction App, apoi a stării modulelor licenței.
+**Conversație:** https://claude.ai/code/session_012CqDNRAwzCE1JmWxqGtizm
+
+## 2026-12-24 — VaultCore și corecturile de după critică
+**Obiectiv:** profilul complet și corect, cu VaultCore arătat.
+**Făcut:**
+- VaultCore adăugat pe toată lățimea grilei, cu topologia și ce s-a testat
+- Live Auction App: ce merge separat de ce e planificat, badge „in progress”
+- Tabelul licenței: stare pe fiecare modul (Sub-GHz și Wi-Fi pe Pi; BLE parțial; NFC și IR doar pe PC)
+- Acțiunile din workflow fixate pe SHA
+- Verificat cu capturi pe desktop (1280 px) și mobil (400 px)
+**Decizii:** ContactBook scos din profil până la curățarea fișierelor cu contacte.
+**Următorul pas:** curățarea repo-urilor ContactBook și PortScanner.
 **Conversație:** https://claude.ai/code/session_012CqDNRAwzCE1JmWxqGtizm
