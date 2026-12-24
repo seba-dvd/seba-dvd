@@ -51,6 +51,15 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/seba-dvd/NutriTrack"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:22c55e,100:166534&height=110&text=🥗%20NutriTrack&fontSize=60&fontColor=ffffff" width="100%" alt="NutriTrack" /></a>
+      <p>Mobile nutrition and strength-training app with calorie and macro tracking, 262 foods, 58 exercises, workout routines and weight-based goal adjustments. Bilingual English/Romanian interface backed by Supabase.</p>
+      <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+      <img src="https://img.shields.io/badge/latest-f59e0b?style=flat-square" alt="Latest project" />
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/seba-dvd/live-auction-app"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,100:7c2d12&height=110&text=🔨%20Live%20Auction%20App&fontSize=60&fontColor=ffffff" width="100%" alt="Live Auction App" /></a>
       <p>Live auction platform with virtual coins: real-time bidding over WebSockets, fund reservation, anti-sniping and automatic closing. Spring Boot microservices behind a JWT API gateway.</p>
       <p><b>My role:</b> project manager · user-service &amp; api-gateway</p>
@@ -60,6 +69,8 @@
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/team-5%20members-8957e5?style=flat-square" alt="Team of 5" />
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/seba-dvd/KubiDoIt"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:3FCF8E,100:065f46&height=110&text=✅%20KubiDoIt&fontSize=60&fontColor=ffffff" width="100%" alt="KubiDoIt" /></a>
       <p>To-do app for individuals and groups sharing tasks, synced in real time across web, Android and iOS.</p>
