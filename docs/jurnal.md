@@ -1,0 +1,18 @@
+# Jurnal – Profil GitHub (seba-dvd)
+
+## 2026-12-24 — Licența și Straja în profil
+**Obiectiv:** README-ul adus la zi, cu repo-ul RPi multitool la lucrarea de licență.
+**Făcut:**
+- Citite repo-urile licență, Straja, NutriTrack, VaultCore, portofoliu, Live Auction → blocul „Coming soon” înlocuit cu Multi-Tool Pentesting Platform (5 module, stare, principii)
+- Testele licenței rulate fără hardware → 291 trecute
+- Straja adăugată prima în grilă; prezentarea, stack-ul și contactul (portofoliu, CV, LinkedIn) actualizate
+- Verificat cu capturi pe GitHub (desktop, tema luminoasă), apoi merge fast-forward în `main` (744b715 → 8f7e94b)
+**A picat / abandonat:**
+- Două bannere stricate — `%26` în capsule-render; înlocuit cu „and”
+- Blocul licenței ca tabel în tabel — depășea lățimea paginii; refăcut cu un tabel simplu
+- VaultCore nu a fost inclus — repo privat; s-a citit doar `main`, iar munca mai nouă e într-un PR deschis
+**Găsit după merge (necorectat):**
+- Descrierea Live Auction App prezintă ca gata funcții neimplementate pe `main`
+- Starea Wi-Fi / BLE din tabelul licenței pare în urmă față de testele din 2026-12-23 (de confirmat)
+**Următorul pas:** corectarea descrierii Live Auction App, apoi a stării modulelor licenței.
+**Conversație:** https://claude.ai/code/session_012CqDNRAwzCE1JmWxqGtizm
